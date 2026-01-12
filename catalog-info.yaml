@@ -1,0 +1,23 @@
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: production-orders-api
+  title: Production Orders API
+  description: API for creating and tracking production orders.
+spec:
+  type: openapi
+  lifecycle: defined
+  definition:
+    $text: ./openapi.yaml
+---
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: async-orders-evet
+  title: Production Orders Event
+  description: Event for creating and tracking production orders.
+spec:
+  type: asyncapi
+  lifecycle: defined
+  definition:
+    $text: ./asyncapi.yaml
