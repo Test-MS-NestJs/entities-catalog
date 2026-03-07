@@ -6,6 +6,7 @@ metadata:
   description: API for creating and tracking production orders.
 spec:
   type: openapi
+  owner: group:default/integration-developer-hub
   lifecycle: defined
   definition:
     $text: ./openapi.yaml
@@ -18,6 +19,8 @@ metadata:
   description: Event for creating and tracking production orders.
 spec:
   type: asyncapi
+  owner: group:default/integration-developer-hub
   lifecycle: defined
   definition:
+
     $text: ./asyncapi.yaml
